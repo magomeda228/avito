@@ -1,0 +1,8 @@
+numpy==2.2.6
+pandas==2.3.0
+scipy==1.16.0
+scikit-learn==1.7.1
+torch>=2.0,<3
+pymorphy3==2.0.6
+pymorphy3-dicts-ru==2.4.417150.4580142
+jupyter==1.1.1
